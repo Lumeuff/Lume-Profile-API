@@ -1,0 +1,19 @@
+{
+    "nome": "volta redonda",
+    "location": "https://maps.google.com/?q=UFF+Volta+Redonda",
+    "blocks": {
+        "YmxjZXhjYQ": {
+            "value": "blcexca",
+            "location": ""
+        },
+        "YmxjZXhjYg": {
+            "value": "blcexcb",
+            "location": ""
+        },
+        "YmxjZXhjYw": {
+            "value": "blcexcc",
+            "location": ""
+        }
+    }
+}
+

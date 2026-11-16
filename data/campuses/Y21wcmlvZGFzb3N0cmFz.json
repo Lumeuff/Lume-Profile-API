@@ -1,0 +1,15 @@
+{
+    "nome": "rio das ostras",
+    "location": "https://maps.google.com/?q=UFF+Rio+das+Ostras",
+    "blocks": {
+        "YmxjZXhjYQ": {
+            "value": "blcexca",
+            "location": ""
+        },
+        "YmxjZXhjYg": {
+            "value": "blcexcb",
+            "location": ""
+        }
+    }
+}
+

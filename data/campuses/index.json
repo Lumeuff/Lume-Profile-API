@@ -1,0 +1,65 @@
+{
+  "count": 12,
+  "results": [
+    {
+      "id": "Y21wYW5ncmFkb3NyZWlz",
+      "name": "Angra dos Reis",
+      "file": "./Y21wYW5ncmFkb3NyZWlz.json"
+    },
+    {
+      "id": "Y21wY2FtcG9zZG9zZ295dGFjYXplcw",
+      "name": "Campos dos Goytacazes",
+      "file": "./Y21wY2FtcG9zZG9zZ295dGFjYXplcw.json"
+    },
+    {
+      "id": "Y21wZ3JhZ29hdGE",
+      "name": "Gragoatá",
+      "file": "./Y21wZ3JhZ29hdGE.json"
+    },
+    {
+      "id": "Y21wbWFjYWU",
+      "name": "Macaé",
+      "file": "./Y21wbWFjYWU.json"
+    },
+    {
+      "id": "Y21wbml0ZXJvaQ",
+      "name": "Niterói",
+      "file": "./Y21wbml0ZXJvaQ.json"
+    },
+    {
+      "id": "Y21wbm92YWZyaWJ1cmdv",
+      "name": "Nova Friburgo",
+      "file": "./Y21wbm92YWZyaWJ1cmdv.json"
+    },
+    {
+      "id": "Y21wcGV0cm9wb2xpcw",
+      "name": "Petrópolis",
+      "file": "./Y21wcGV0cm9wb2xpcw.json"
+    },
+    {
+      "id": "Y21wcHJhaWF2ZXJtZWxoYQ",
+      "name": "Praia Vermelha",
+      "file": "./Y21wcHJhaWF2ZXJtZWxoYQ.json"
+    },
+    {
+      "id": "Y21wcmlvZGFzb3N0cmFz",
+      "name": "Rio das Ostras",
+      "file": "./Y21wcmlvZGFzb3N0cmFz.json"
+    },
+    {
+      "id": "Y21wc2FudG9hbnRvbmlvZGVwYWR1YQ",
+      "name": "Santo Antônio de Pádua",
+      "file": "./Y21wc2FudG9hbnRvbmlvZGVwYWR1YQ.json"
+    },
+    {
+      "id": "Y21wdmFsb25ndWluaG8",
+      "name": "Valonguinho",
+      "file": "./Y21wdmFsb25ndWluaG8.json"
+    },
+    {
+      "id": "Y21wdm9sdGFyZWRvbmRh",
+      "name": "Volta Redonda",
+      "file": "./Y21wdm9sdGFyZWRvbmRh.json"
+    }
+  ]
+}

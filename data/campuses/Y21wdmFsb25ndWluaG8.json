@@ -1,0 +1,58 @@
+{
+  "nome": "valonguinho",
+  "location": "https://maps.google.com/?q=UFF+Campus+do+Valonguinho",
+  "blocks": {
+    "YmxjYQ": {
+      "value": "a",
+      "location": ""
+    },
+    "YmxjYg": {
+      "value": "b",
+      "location": ""
+    },
+    "YmxjYw": {
+      "value": "c",
+      "location": ""
+    },
+    "YmxjZA": {
+      "value": "d",
+      "location": ""
+    },
+    "YmxjZQ": {
+      "value": "e",
+      "location": ""
+    },
+    "YmxjZXhjYQ": {
+      "value": "blcexca",
+      "location": ""
+    },
+    "YmxjZXhjYg": {
+      "value": "blcexcb",
+      "location": ""
+    },
+    "YmxjZXhjYw": {
+      "value": "blcexcc",
+      "location": ""
+    },
+    "YmxjZXhjZA": {
+      "value": "blcexcd",
+      "location": ""
+    },
+    "YmxjZXhjZQ": {
+      "value": "blcexce",
+      "location": ""
+    },
+    "YmxjZXhjZg": {
+      "value": "blcexcf",
+      "location": ""
+    },
+    "YmxjZXhjZw": {
+      "value": "blcexcg",
+      "location": ""
+    },
+    "YmxjZXhjaA": {
+      "value": "blcexch",
+      "location": ""
+    }
+  }
+}

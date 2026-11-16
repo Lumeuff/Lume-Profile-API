@@ -1,0 +1,10 @@
+{
+    "nome": "nova friburgo",
+    "location": "https://maps.google.com/?q=UFF+Nova+Friburgo",
+    "blocks": {
+        "YmxjZXhjYQ": {
+            "value": "blcexca",
+            "location": ""
+        }
+    }
+}

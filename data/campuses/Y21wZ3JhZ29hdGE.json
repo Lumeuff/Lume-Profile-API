@@ -1,0 +1,70 @@
+{
+    "nome": "gragoata",
+    "location": "https://maps.app.goo.gl/SDaGQu1Zr8SAvHZp6",
+    "blocks": {
+        "YmxjYQ": {
+            "value": "A",
+            "location": ""
+        },
+        "YmxjYg": {
+            "value": "B",
+            "location": ""
+        },
+        "YmxjYw": {
+            "value": "C",
+            "location": ""
+        },
+        "YmxjZA": {
+            "value": "D",
+            "location": ""
+        },
+        "YmxjZQ": {
+            "value": "E",
+            "location": ""
+        },
+        "YmxjZg": {
+            "value": "F",
+            "location": ""
+        },
+        "YmxjZw": {
+            "value": "G",
+            "location": ""
+        },
+        "YmxjaA": {
+            "value": "H",
+            "location": ""
+        },
+        "YmxjaQ": {
+            "value": "I",
+            "location": ""
+        },
+        "Ymxjag": {
+            "value": "J",
+            "location": ""
+        },
+        "Ymxjaw": {
+            "value": "K",
+            "location": ""
+        },
+        "YmxjbA": {
+            "value": "L",
+            "location": ""
+        },
+        "YmxjbQ": {
+            "value": "M",
+            "location": ""
+        },
+        "Ymxjbg": {
+            "value": "N",
+            "location": ""
+        },
+        "Ymxjbw": {
+            "value": "O",
+            "location": ""
+        },
+        "YmxjcA": {
+            "value": "P",
+            "location": ""
+        }
+    }
+}

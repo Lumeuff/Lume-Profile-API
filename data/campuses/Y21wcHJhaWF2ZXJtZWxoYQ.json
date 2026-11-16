@@ -1,0 +1,35 @@
+{
+    "nome": "praia vermelha",
+    "location": "https://maps.google.com/?q=UFF+Campus+da+Praia+Vermelha",
+    "blocks": {
+        "YmxjZA": {
+            "value": "D",
+            "location": ""
+        },
+        "YmxjZQ": {
+            "value": "E",
+            "location": ""
+        },
+        "YmxjZg": {
+            "value": "F",
+            "location": ""
+        },
+        "YmxjaA": {
+            "value": "H",
+            "location": ""
+        },
+        "Ymxjbw": {
+            "value": "O",
+            "location": ""
+        },
+        "YmxjcA": {
+            "value": "P",
+            "location": ""
+        },
+        "YmxjZXhjYQ": {
+            "value": "blcexca",
+            "location": ""
+        }
+    }
+}
+
