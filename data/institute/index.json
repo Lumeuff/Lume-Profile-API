@@ -1,0 +1,220 @@
+{
+  "count": 43,
+  "results": [
+    {
+      "id": "aW5zdGNvbGVnaW91bml2ZXJzaXRhcmlvZ2VyYWxkb3JlaXM",
+      "name": "instcolegiouniversitariogeraldoreis",
+      "file": "./aW5zdGNvbGVnaW91bml2ZXJzaXRhcmlvZ2VyYWxkb3JlaXM.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlYXJxdWl0ZXR1cmFldXJiYW5pc21v",
+      "name": "instescoladearquiteturaeurbanismo",
+      "file": "./aW5zdGVzY29sYWRlYXJxdWl0ZXR1cmFldXJiYW5pc21v.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlZW5mZXJtYWdlbWF1cm9yYWRlYWZvbnNvY29zdGE",
+      "name": "instescoladeenfermagemauroradeafonsocosta",
+      "file": "./aW5zdGVzY29sYWRlZW5mZXJtYWdlbWF1cm9yYWRlYWZvbnNvY29zdGE.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYQ",
+      "name": "instescoladeengenharia",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYQ.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYWRlcGV0cm9wb2xpcw",
+      "name": "instescoladeengenhariadepetropolis",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWRlcGV0cm9wb2xpcw.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYWluZHVzdHJpYWxtZXRhbHVyZ2ljYWRldm9sdGFyZWRvbmRh",
+      "name": "instescoladeengenhariaindustrialmetalurgicadevoltaredonda",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWluZHVzdHJpYWxtZXRhbHVyZ2ljYWRldm9sdGFyZWRvbmRh.json"
+    },
+    {
+      "id": "aW5zdGVzY29sYWRlc2Vydmljb3NvY2lhbA",
+      "name": "instescoladeservicosocial",
+      "file": "./aW5zdGVzY29sYWRlc2Vydmljb3NvY2lhbA.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlYWRtaW5pc3RyYWNhb2VjaWVuY2lhc2NvbnRhYmVpcw",
+      "name": "instfaculdadedeadministracaoecienciascontabeis",
+      "file": "./aW5zdGZhY3VsZGFkZWRlYWRtaW5pc3RyYWNhb2VjaWVuY2lhc2NvbnRhYmVpcw.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlZGlyZWl0bw",
+      "name": "instfaculdadededireito",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZGlyZWl0bw.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlZWNvbm9taWE",
+      "name": "instfaculdadedeeconomia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZWNvbm9taWE.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlZWR1Y2FjYW8",
+      "name": "instfaculdadedeeducacao",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZWR1Y2FjYW8.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlZmFybWFjaWE",
+      "name": "instfaculdadedefarmacia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZmFybWFjaWE.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlb2RvbnRvbG9naWE",
+      "name": "instfaculdadedeodontologia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlb2RvbnRvbG9naWE.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlbWVkaWNpbmE",
+      "name": "instfaculdadedemedicina",
+      "file": "./aW5zdGZhY3VsZGFkZWRlbWVkaWNpbmE.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRlbnV0cmljYW8",
+      "name": "instfaculdadedenutricao",
+      "file": "./aW5zdGZhY3VsZGFkZWRlbnV0cmljYW8.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRldHVyaXNtb2Vob3RlbGFyaWE",
+      "name": "instfaculdadedeturismoehotelaria",
+      "file": "./aW5zdGZhY3VsZGFkZWRldHVyaXNtb2Vob3RlbGFyaWE.json"
+    },
+    {
+      "id": "aW5zdGZhY3VsZGFkZWRldmV0ZXJpbmFyaWE",
+      "name": "instfaculdadedeveterinaria",
+      "file": "./aW5zdGZhY3VsZGFkZWRldmV0ZXJpbmFyaWE.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2Jpb21lZGljbw",
+      "name": "instinstitutobiomedico",
+      "file": "./aW5zdGluc3RpdHV0b2Jpb21lZGljbw.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY29tcHV0YWNhbw",
+      "name": "instinstitutodecomputacao",
+      "file": "./aW5zdGluc3RpdHV0b2RlY29tcHV0YWNhbw.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYWV0ZWNub2xvZ2lhZGVyaW9kYXNvc3RyYXM",
+      "name": "instinstitutodecienciaetecnologiaderiodasostras",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYWV0ZWNub2xvZ2lhZGVyaW9kYXNvc3RyYXM.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZQ",
+      "name": "instinstitutodecienciasdasociedade",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZWRlc2Vudm9sdmltZW50b3JlZ2lvbmFs",
+      "name": "instinstitutodecienciasdasociedadedesenvolvimentoregional",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZWRlc2Vudm9sdmltZW50b3JlZ2lvbmFs.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNleGF0YXM",
+      "name": "instinstitutodecienciasexatas",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNleGF0YXM.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZWZpbG9zb2ZpYQ",
+      "name": "instinstitutodecienciashumanasefilosofia",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZWZpbG9zb2ZpYQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZXNvY2lhaXM",
+      "name": "instinstitutodecienciashumanasesociais",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZXNvY2lhaXM.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlYXJ0ZWVjb211bmljYWNhb3NvY2lhbA",
+      "name": "instinstitutodearteecomunicacaosocial",
+      "file": "./aW5zdGluc3RpdHV0b2RlYXJ0ZWVjb211bmljYWNhb3NvY2lhbA.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlYmlvbG9naWE",
+      "name": "instinstitutodebiologia",
+      "file": "./aW5zdGluc3RpdHV0b2RlYmlvbG9naWE.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZ2VvY2llbmNpYXM",
+      "name": "instinstitutodegeociencias",
+      "file": "./aW5zdGluc3RpdHV0b2RlZ2VvY2llbmNpYXM.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZWR1Y2FjYW9kZWFuZ3JhZG9zcmVpcw",
+      "name": "instinstitutodeeducacaodeangradosreis",
+      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FjYW9kZWFuZ3JhZG9zcmVpcw.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZWR1Y2FvZmlzaWNh",
+      "name": "instinstitutodeeducaofisica",
+      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FvZmlzaWNh.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9kZWNvbmZsaXRvc2luZWFj",
+      "name": "instinstitutodeestudoscomparadosemadministracaodeconflitosineac",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9kZWNvbmZsaXRvc2luZWFj.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9pbnN0aXR1Y2lvbmFsZGVjb25mbGl0b3NpbmN0aW5lYWM",
+      "name": "instinstitutodeestudoscomparadosemadministracaoinstitucionaldeconflitosinctineac",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9pbnN0aXR1Y2lvbmFsZGVjb25mbGl0b3NpbmN0aW5lYWM.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2VzdHJhdGVnaWNvcw",
+      "name": "instinstitutodeestudosestrategicos",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2VzdHJhdGVnaWNvcw.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlZmlzaWNh",
+      "name": "instinstitutodefisica",
+      "file": "./aW5zdGluc3RpdHV0b2RlZmlzaWNh.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlaGlzdG9yaWE",
+      "name": "instinstitutodehistoria",
+      "file": "./aW5zdGluc3RpdHV0b2RlaGlzdG9yaWE.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlaHVtYW5pZGFkZXNlc2F1ZGU",
+      "name": "instinstitutodehumanidadesesaude",
+      "file": "./aW5zdGluc3RpdHV0b2RlaHVtYW5pZGFkZXNlc2F1ZGU.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlbGV0cmFz",
+      "name": "instinstitutodeletras",
+      "file": "./aW5zdGluc3RpdHV0b2RlbGV0cmFz.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlbWF0ZW1hdGljYWVlc3RhdGlzdGljYQ",
+      "name": "instinstitutodematematicaeestatistica",
+      "file": "./aW5zdGluc3RpdHV0b2RlbWF0ZW1hdGljYWVlc3RhdGlzdGljYQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2Rlc2F1ZGVjb2xldGl2YQ",
+      "name": "instinstitutodesaudecoletiva",
+      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVjb2xldGl2YQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2Rlc2F1ZGVkZW5vdmFmcmlidXJnbw",
+      "name": "instinstitutodesaudedenovafriburgo",
+      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVkZW5vdmFmcmlidXJnbw.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlcHNpY29sb2dpYQ",
+      "name": "instinstitutodepsicologia",
+      "file": "./aW5zdGluc3RpdHV0b2RlcHNpY29sb2dpYQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2RlcXVpbWljYQ",
+      "name": "instinstitutodequimica",
+      "file": "./aW5zdGluc3RpdHV0b2RlcXVpbWljYQ.json"
+    },
+    {
+      "id": "aW5zdGluc3RpdHV0b2Rvbm9yb2VzdGVmbHVtaW5lbnNlZGVlZHVjYWNhb3N1cGVyaW9y",
+      "name": "instinstitutodonoroestefluminensedeeducacaosuperior",
+      "file": "./aW5zdGluc3RpdHV0b2Rvbm9yb2VzdGVmbHVtaW5lbnNlZGVlZHVjYWNhb3N1cGVyaW9y.json"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
 {
-  "campuses": "campuses/index.json",
-  "institutes": "institutes/index.json"
+  "campuses": "campus/index.json",
+  "institutes": "institute/index.json"
 }
