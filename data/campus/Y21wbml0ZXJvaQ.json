@@ -1,0 +1,43 @@
+{
+    "nome": "Niteroi",
+    "location": "https://maps.app.goo.gl/Y8eNjjkq1r8vB11e6",
+    "partial": {
+        "cHJ0cmVpdG9yaWE": {
+            "name": "Reitoria",
+            "path": "./partial/cHJ0cmVpdG9yaWE.json"
+        },
+        "cHJ0ZmFjdWxkYWRlZGVkaXJlaXRv": {
+            "name": "Faculdade de Direito",
+            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVkaXJlaXRv.json"
+        },
+        "cHJ0aW5zdGl0dXRvYmlvbWVkaWNv": {
+            "name": "Instituto Biomédico",
+            "path": "./partial/cHJ0aW5zdGl0dXRvYmlvbWVkaWNv.json"
+        },
+        "cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ": {
+            "name": "Faculdade de Farmácia",
+            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ.json"
+        },
+        "cHJ0ZmFybWFjaWF1bml2ZXJzaXRhcmlh": {
+            "name": "Farmácia Universitária",
+            "path": "./partial/cHJ0ZmFybWFjaWF1bml2ZXJzaXRhcmlh.json"
+        },
+        "cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ": {
+            "name": "Faculdade de Veterinária",
+            "path": "./partial/cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ.json"
+        },
+        "cHJ0aHV2ZXQ": {
+            "name": "HUVET",
+            "path": "./partial/cHJ0aHV2ZXQ.json"
+        },
+        "cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt": {
+            "name": "Escola de Enfermagem",
+            "path": "./partial/cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt.json"
+        },
+        "cHJ0ZmFjdWxkYWRlZGVtZWRpY2luYQ": {
+            "name": "Faculdade de Medicina",
+            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVtZWRpY2luYQ.json"
+        }
+        
+    }
+}

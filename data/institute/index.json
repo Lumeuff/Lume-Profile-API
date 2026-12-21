@@ -3,218 +3,261 @@
   "results": [
     {
       "id": "aW5zdGNvbGVnaW91bml2ZXJzaXRhcmlvZ2VyYWxkb3JlaXM",
-      "name": "instcolegiouniversitariogeraldoreis",
-      "file": "./aW5zdGNvbGVnaW91bml2ZXJzaXRhcmlvZ2VyYWxkb3JlaXM.json"
+      "name": "Colégio Universitário Geraldo Reis",
+      "file": "./aW5zdGNvbGVnaW91bml2ZXJzaXRhcmlvZ2VyYWxkb3JlaXM.json",
+      "path": "colegio-universitario-geraldo-reis"
     },
     {
       "id": "aW5zdGVzY29sYWRlYXJxdWl0ZXR1cmFldXJiYW5pc21v",
-      "name": "instescoladearquiteturaeurbanismo",
-      "file": "./aW5zdGVzY29sYWRlYXJxdWl0ZXR1cmFldXJiYW5pc21v.json"
+      "name": "Escola de Arquitetura e Urbanismo",
+      "file": "./aW5zdGVzY29sYWRlYXJxdWl0ZXR1cmFldXJiYW5pc21v.json",
+      "path": "escola-de-arquitetura-e-urbanismo"
     },
     {
       "id": "aW5zdGVzY29sYWRlZW5mZXJtYWdlbWF1cm9yYWRlYWZvbnNvY29zdGE",
-      "name": "instescoladeenfermagemauroradeafonsocosta",
-      "file": "./aW5zdGVzY29sYWRlZW5mZXJtYWdlbWF1cm9yYWRlYWZvbnNvY29zdGE.json"
+      "name": "Escola de Enfermagem Aurora de Afonso Costa",
+      "file": "./aW5zdGVzY29sYWRlZW5mZXJtYWdlbWF1cm9yYWRlYWZvbnNvY29zdGE.json",
+      "path": "escola-de-enfermagem-aurora-de-afonso-costa"
     },
     {
       "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYQ",
-      "name": "instescoladeengenharia",
-      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYQ.json"
+      "name": "Escola de Engenharia",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYQ.json",
+      "path": "escola-de-engenharia"
     },
     {
       "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYWRlcGV0cm9wb2xpcw",
-      "name": "instescoladeengenhariadepetropolis",
-      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWRlcGV0cm9wb2xpcw.json"
+      "name": "Escola de Engenharia de Petrópolis",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWRlcGV0cm9wb2xpcw.json",
+      "path": "escola-de-engenharia-de-petropolis"
     },
     {
       "id": "aW5zdGVzY29sYWRlZW5nZW5oYXJpYWluZHVzdHJpYWxtZXRhbHVyZ2ljYWRldm9sdGFyZWRvbmRh",
-      "name": "instescoladeengenhariaindustrialmetalurgicadevoltaredonda",
-      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWluZHVzdHJpYWxtZXRhbHVyZ2ljYWRldm9sdGFyZWRvbmRh.json"
+      "name": "Escola de Engenharia Industrial Metalúrgica de Volta Redonda",
+      "file": "./aW5zdGVzY29sYWRlZW5nZW5oYXJpYWluZHVzdHJpYWxtZXRhbHVyZ2ljYWRldm9sdGFyZWRvbmRh.json",
+      "path": "escola-de-engenharia-industrial-metalurgica-de-volta-redonda"
     },
     {
       "id": "aW5zdGVzY29sYWRlc2Vydmljb3NvY2lhbA",
-      "name": "instescoladeservicosocial",
-      "file": "./aW5zdGVzY29sYWRlc2Vydmljb3NvY2lhbA.json"
+      "name": "Escola de Serviço Social",
+      "file": "./aW5zdGVzY29sYWRlc2Vydmljb3NvY2lhbA.json",
+      "path": "escola-de-servico-social"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlYWRtaW5pc3RyYWNhb2VjaWVuY2lhc2NvbnRhYmVpcw",
-      "name": "instfaculdadedeadministracaoecienciascontabeis",
-      "file": "./aW5zdGZhY3VsZGFkZWRlYWRtaW5pc3RyYWNhb2VjaWVuY2lhc2NvbnRhYmVpcw.json"
+      "name": "Faculdade de Administração e Ciências Contábeis",
+      "file": "./aW5zdGZhY3VsZGFkZWRlYWRtaW5pc3RyYWNhb2VjaWVuY2lhc2NvbnRhYmVpcw.json",
+      "path": "faculdade-de-administracao-e-ciencias-contabeis"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlZGlyZWl0bw",
-      "name": "instfaculdadededireito",
-      "file": "./aW5zdGZhY3VsZGFkZWRlZGlyZWl0bw.json"
+      "name": "Faculdade de Direito",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZGlyZWl0bw.json",
+      "path": "faculdade-de-direito"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlZWNvbm9taWE",
-      "name": "instfaculdadedeeconomia",
-      "file": "./aW5zdGZhY3VsZGFkZWRlZWNvbm9taWE.json"
+      "name": "Faculdade de Economia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZWNvbm9taWE.json",
+      "path": "faculdade-de-economia"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlZWR1Y2FjYW8",
-      "name": "instfaculdadedeeducacao",
-      "file": "./aW5zdGZhY3VsZGFkZWRlZWR1Y2FjYW8.json"
+      "name": "Faculdade de Educação",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZWR1Y2FjYW8.json",
+      "path": "faculdade-de-educacao"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlZmFybWFjaWE",
-      "name": "instfaculdadedefarmacia",
-      "file": "./aW5zdGZhY3VsZGFkZWRlZmFybWFjaWE.json"
+      "name": "Faculdade de Farmácia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlZmFybWFjaWE.json",
+      "path": "faculdade-de-farmacia"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlb2RvbnRvbG9naWE",
-      "name": "instfaculdadedeodontologia",
-      "file": "./aW5zdGZhY3VsZGFkZWRlb2RvbnRvbG9naWE.json"
+      "name": "Faculdade de Odontologia",
+      "file": "./aW5zdGZhY3VsZGFkZWRlb2RvbnRvbG9naWE.json",
+      "path": "faculdade-de-odontologia"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlbWVkaWNpbmE",
-      "name": "instfaculdadedemedicina",
-      "file": "./aW5zdGZhY3VsZGFkZWRlbWVkaWNpbmE.json"
+      "name": "Faculdade de Medicina",
+      "file": "./aW5zdGZhY3VsZGFkZWRlbWVkaWNpbmE.json",
+      "path": "faculdade-de-medicina"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRlbnV0cmljYW8",
-      "name": "instfaculdadedenutricao",
-      "file": "./aW5zdGZhY3VsZGFkZWRlbnV0cmljYW8.json"
+      "name": "Faculdade de Nutrição",
+      "file": "./aW5zdGZhY3VsZGFkZWRlbnV0cmljYW8.json",
+      "path": "faculdade-de-nutricao"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRldHVyaXNtb2Vob3RlbGFyaWE",
-      "name": "instfaculdadedeturismoehotelaria",
-      "file": "./aW5zdGZhY3VsZGFkZWRldHVyaXNtb2Vob3RlbGFyaWE.json"
+      "name": "Faculdade de Turismo e Hotelaria",
+      "file": "./aW5zdGZhY3VsZGFkZWRldHVyaXNtb2Vob3RlbGFyaWE.json",
+      "path": "faculdade-de-turismo-e-hotelaria"
     },
     {
       "id": "aW5zdGZhY3VsZGFkZWRldmV0ZXJpbmFyaWE",
-      "name": "instfaculdadedeveterinaria",
-      "file": "./aW5zdGZhY3VsZGFkZWRldmV0ZXJpbmFyaWE.json"
+      "name": "Faculdade de Veterinária",
+      "file": "./aW5zdGZhY3VsZGFkZWRldmV0ZXJpbmFyaWE.json",
+      "path": "faculdade-de-veterinaria"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2Jpb21lZGljbw",
-      "name": "instinstitutobiomedico",
-      "file": "./aW5zdGluc3RpdHV0b2Jpb21lZGljbw.json"
+      "name": "Instituto Biomédico",
+      "file": "./aW5zdGluc3RpdHV0b2Jpb21lZGljbw.json",
+      "path": "instituto-biomedico"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY29tcHV0YWNhbw",
-      "name": "instinstitutodecomputacao",
-      "file": "./aW5zdGluc3RpdHV0b2RlY29tcHV0YWNhbw.json"
+      "name": "Instituto de Computação",
+      "file": "./aW5zdGluc3RpdHV0b2RlY29tcHV0YWNhbw.json",
+      "path": "instituto-de-computacao"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYWV0ZWNub2xvZ2lhZGVyaW9kYXNvc3RyYXM",
-      "name": "instinstitutodecienciaetecnologiaderiodasostras",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYWV0ZWNub2xvZ2lhZGVyaW9kYXNvc3RyYXM.json"
+      "name": "Instituto de Ciência e Tecnologia de Rio das Ostras",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYWV0ZWNub2xvZ2lhZGVyaW9kYXNvc3RyYXM.json",
+      "path": "instituto-de-ciencia-e-tecnologia-de-rio-das-ostras"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZQ",
-      "name": "instinstitutodecienciasdasociedade",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZQ.json"
+      "name": "Instituto de Ciências da Sociedade",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZQ.json",
+      "path": "instituto-de-ciencias-da-sociedade"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZWRlc2Vudm9sdmltZW50b3JlZ2lvbmFs",
-      "name": "instinstitutodecienciasdasociedadedesenvolvimentoregional",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZWRlc2Vudm9sdmltZW50b3JlZ2lvbmFs.json"
+      "name": "Instituto de Ciências da Sociedade e Desenvolvimento Regional",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNkYXNvY2llZGFkZWRlc2Vudm9sdmltZW50b3JlZ2lvbmFs.json",
+      "path": "instituto-de-ciencias-da-sociedade-e-desenvolvimento-regional"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNleGF0YXM",
-      "name": "instinstitutodecienciasexatas",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNleGF0YXM.json"
+      "name": "Instituto de Ciências Exatas",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNleGF0YXM.json",
+      "path": "instituto-de-ciencias-exatas"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZWZpbG9zb2ZpYQ",
-      "name": "instinstitutodecienciashumanasefilosofia",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZWZpbG9zb2ZpYQ.json"
+      "name": "Instituto de Ciências Humanas e Filosofia",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZWZpbG9zb2ZpYQ.json",
+      "path": "instituto-de-ciencias-humanas-e-filosofia"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZXNvY2lhaXM",
-      "name": "instinstitutodecienciashumanasesociais",
-      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZXNvY2lhaXM.json"
+      "name": "Instituto de Ciências Humanas e Sociais",
+      "file": "./aW5zdGluc3RpdHV0b2RlY2llbmNpYXNodW1hbmFzZXNvY2lhaXM.json",
+      "path": "instituto-de-ciencias-humanas-e-sociais"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlYXJ0ZWVjb211bmljYWNhb3NvY2lhbA",
-      "name": "instinstitutodearteecomunicacaosocial",
-      "file": "./aW5zdGluc3RpdHV0b2RlYXJ0ZWVjb211bmljYWNhb3NvY2lhbA.json"
+      "name": "Instituto de Arte e Comunicação Social",
+      "file": "./aW5zdGluc3RpdHV0b2RlYXJ0ZWVjb211bmljYWNhb3NvY2lhbA.json",
+      "path": "instituto-de-arte-e-comunicacao-social"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlYmlvbG9naWE",
-      "name": "instinstitutodebiologia",
-      "file": "./aW5zdGluc3RpdHV0b2RlYmlvbG9naWE.json"
+      "name": "Instituto de Biologia",
+      "file": "./aW5zdGluc3RpdHV0b2RlYmlvbG9naWE.json",
+      "path": "instituto-de-biologia"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZ2VvY2llbmNpYXM",
-      "name": "instinstitutodegeociencias",
-      "file": "./aW5zdGluc3RpdHV0b2RlZ2VvY2llbmNpYXM.json"
+      "name": "Instituto de Geociências",
+      "file": "./aW5zdGluc3RpdHV0b2RlZ2VvY2llbmNpYXM.json",
+      "path": "instituto-de-geociencias"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZWR1Y2FjYW9kZWFuZ3JhZG9zcmVpcw",
-      "name": "instinstitutodeeducacaodeangradosreis",
-      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FjYW9kZWFuZ3JhZG9zcmVpcw.json"
+      "name": "Instituto de Educação de Angra dos Reis",
+      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FjYW9kZWFuZ3JhZG9zcmVpcw.json",
+      "path": "instituto-de-educacao-de-angra-dos-reis"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZWR1Y2FvZmlzaWNh",
-      "name": "instinstitutodeeducaofisica",
-      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FvZmlzaWNh.json"
+      "name": "Instituto de Educação Física",
+      "file": "./aW5zdGluc3RpdHV0b2RlZWR1Y2FvZmlzaWNh.json",
+      "path": "instituto-de-educacao-fisica"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9kZWNvbmZsaXRvc2luZWFj",
-      "name": "instinstitutodeestudoscomparadosemadministracaodeconflitosineac",
-      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9kZWNvbmZsaXRvc2luZWFj.json"
+      "name": "Instituto de Estudos Comparados em Administração de Conflitos (INEAC)",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9kZWNvbmZsaXRvc2luZWFj.json",
+      "path": "instituto-de-estudos-comparados-em-administracao-de-conflitos-ineac"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9pbnN0aXR1Y2lvbmFsZGVjb25mbGl0b3NpbmN0aW5lYWM",
-      "name": "instinstitutodeestudoscomparadosemadministracaoinstitucionaldeconflitosinctineac",
-      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9pbnN0aXR1Y2lvbmFsZGVjb25mbGl0b3NpbmN0aW5lYWM.json"
+      "name": "Instituto de Estudos Comparados em Administração Institucional de Conflitos (INCT-INEAC)",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2NvbXBhcmFkb3NlbWFkbWluaXN0cmFjYW9pbnN0aXR1Y2lvbmFsZGVjb25mbGl0b3NpbmN0aW5lYWM.json",
+      "path": "instituto-de-estudos-comparados-em-administracao-institucional-de-conflitos-inct-ineac"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZXN0dWRvc2VzdHJhdGVnaWNvcw",
-      "name": "instinstitutodeestudosestrategicos",
-      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2VzdHJhdGVnaWNvcw.json"
+      "name": "Instituto de Estudos Estratégicos",
+      "file": "./aW5zdGluc3RpdHV0b2RlZXN0dWRvc2VzdHJhdGVnaWNvcw.json",
+      "path": "instituto-de-estudos-estrategicos"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlZmlzaWNh",
-      "name": "instinstitutodefisica",
-      "file": "./aW5zdGluc3RpdHV0b2RlZmlzaWNh.json"
+      "name": "Instituto de Física",
+      "file": "./aW5zdGluc3RpdHV0b2RlZmlzaWNh.json",
+      "path": "instituto-de-fisica"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlaGlzdG9yaWE",
-      "name": "instinstitutodehistoria",
-      "file": "./aW5zdGluc3RpdHV0b2RlaGlzdG9yaWE.json"
+      "name": "Instituto de História",
+      "file": "./aW5zdGluc3RpdHV0b2RlaGlzdG9yaWE.json",
+      "path": "instituto-de-historia"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlaHVtYW5pZGFkZXNlc2F1ZGU",
-      "name": "instinstitutodehumanidadesesaude",
-      "file": "./aW5zdGluc3RpdHV0b2RlaHVtYW5pZGFkZXNlc2F1ZGU.json"
+      "name": "Instituto de Humanidades e Saúde",
+      "file": "./aW5zdGluc3RpdHV0b2RlaHVtYW5pZGFkZXNlc2F1ZGU.json",
+      "path": "instituto-de-humanidades-e-saude"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlbGV0cmFz",
-      "name": "instinstitutodeletras",
-      "file": "./aW5zdGluc3RpdHV0b2RlbGV0cmFz.json"
+      "name": "Instituto de Letras",
+      "file": "./aW5zdGluc3RpdHV0b2RlbGV0cmFz.json",
+      "path": "instituto-de-letras"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlbWF0ZW1hdGljYWVlc3RhdGlzdGljYQ",
-      "name": "instinstitutodematematicaeestatistica",
-      "file": "./aW5zdGluc3RpdHV0b2RlbWF0ZW1hdGljYWVlc3RhdGlzdGljYQ.json"
+      "name": "Instituto de Matemática e Estatística",
+      "file": "./aW5zdGluc3RpdHV0b2RlbWF0ZW1hdGljYWVlc3RhdGlzdGljYQ.json",
+      "path": "instituto-de-matematica-e-estatistica"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2Rlc2F1ZGVjb2xldGl2YQ",
-      "name": "instinstitutodesaudecoletiva",
-      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVjb2xldGl2YQ.json"
+      "name": "Instituto de Saúde Coletiva",
+      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVjb2xldGl2YQ.json",
+      "path": "instituto-de-saude-coletiva"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2Rlc2F1ZGVkZW5vdmFmcmlidXJnbw",
-      "name": "instinstitutodesaudedenovafriburgo",
-      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVkZW5vdmFmcmlidXJnbw.json"
+      "name": "Instituto de Saúde de Nova Friburgo",
+      "file": "./aW5zdGluc3RpdHV0b2Rlc2F1ZGVkZW5vdmFmcmlidXJnbw.json",
+      "path": "instituto-de-saude-de-nova-friburgo"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlcHNpY29sb2dpYQ",
-      "name": "instinstitutodepsicologia",
-      "file": "./aW5zdGluc3RpdHV0b2RlcHNpY29sb2dpYQ.json"
+      "name": "Instituto de Psicologia",
+      "file": "./aW5zdGluc3RpdHV0b2RlcHNpY29sb2dpYQ.json",
+      "path": "instituto-de-psicologia"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2RlcXVpbWljYQ",
-      "name": "instinstitutodequimica",
-      "file": "./aW5zdGluc3RpdHV0b2RlcXVpbWljYQ.json"
+      "name": "Instituto de Química",
+      "file": "./aW5zdGluc3RpdHV0b2RlcXVpbWljYQ.json",
+      "path": "instituto-de-quimica"
     },
     {
       "id": "aW5zdGluc3RpdHV0b2Rvbm9yb2VzdGVmbHVtaW5lbnNlZGVlZHVjYWNhb3N1cGVyaW9y",
-      "name": "instinstitutodonoroestefluminensedeeducacaosuperior",
-      "file": "./aW5zdGluc3RpdHV0b2Rvbm9yb2VzdGVmbHVtaW5lbnNlZGVlZHVjYWNhb3N1cGVyaW9y.json"
+      "name": "Instituto do Noroeste Fluminense de Educação Superior",
+      "file": "./aW5zdGluc3RpdHV0b2Rvbm9yb2VzdGVmbHVtaW5lbnNlZGVlZHVjYWNhb3N1cGVyaW9y.json",
+      "path": "instituto-do-noroeste-fluminense-de-educacao-superior"
     }
   ]
 }

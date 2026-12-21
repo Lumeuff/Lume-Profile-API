@@ -97,13 +97,13 @@ async function loadIndex(folder) {
     const file = basename(r.file || r.id);
     const id = r.id || file;
     const decoded = stripPrefix(b64urlDecode(file));
-    const slug = slugify(r.name) || slugify(decoded) || file;
+    const slug = r.path || slugify(decoded) || file;
     return {
       id,
       name: r.name,
       file: `${file}.json`,
       slug,
-      keys: new Set([norm(r.name), norm(decoded), norm(id), norm(file)].filter(Boolean)),
+      keys: new Set([norm(r.path), norm(r.name), norm(decoded), norm(id), norm(file)].filter(Boolean)),
     };
   });
 }
@@ -147,8 +147,41 @@ async function handleItem(param, folder) {
   const entry = findEntry(entries, param);
   if (!entry) return notFound(`Item "${param}" não encontrado.`);
 
+  // Niterói é um índice de unidades isoladas, não um campus navegável.
+  if (folder === "campus" && entry.slug === "niteroi") {
+    return notFound(`Item "${param}" não encontrado.`);
+  }
+
   const res = await fetchOrigin(`${folder}/${entry.file}`);
   if (!res.ok) return notFound(`Arquivo de dados de "${param}" não encontrado.`);
+  return json(await res.json());
+}
+
+async function handlePartial(campusParam, partialParam, folder) {
+  if (folder !== "campus") return notFound();
+
+  const campuses = await loadIndex(folder);
+  const campus = findEntry(campuses, campusParam);
+  if (!campus || campus.slug !== "niteroi") return notFound();
+
+  const campusRes = await fetchOrigin(`${folder}/${campus.file}`);
+  if (!campusRes.ok) return notFound(`Índice do campus "${campusParam}" não encontrado.`);
+  const campusData = await campusRes.json();
+  const partials = campusData.partial;
+  if (!partials || typeof partials !== "object") return notFound();
+
+  const raw = decodeURIComponent(partialParam).replace(/\.json$/i, "");
+  const n = norm(raw);
+  const partial = Object.entries(partials).find(([id, item]) =>
+    id === raw || norm(id) === n || norm(item?.name) === n
+  );
+  if (!partial) return notFound(`Unidade "${partialParam}" não encontrada.`);
+
+  // O caminho vem do índice, mas só aceitamos arquivos dentro de partial/.
+  const [id, item] = partial;
+  const file = basename(item.path || id);
+  const res = await fetchOrigin(`${folder}/partial/${file}.json`);
+  if (!res.ok) return notFound(`Arquivo da unidade "${partialParam}" não encontrado.`);
   return json(await res.json());
 }
 
@@ -168,6 +201,7 @@ async function route(request) {
 
   if (parts.length === 1) return handleList(url, key, folder);
   if (parts.length === 2) return handleItem(parts[1], folder);
+  if (parts.length === 3) return handlePartial(parts[1], parts[2], folder);
   return notFound();
 }
 
