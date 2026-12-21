@@ -4,40 +4,48 @@
     "partial": {
         "cHJ0cmVpdG9yaWE": {
             "name": "Reitoria",
-            "path": "./partial/cHJ0cmVpdG9yaWE.json"
+            "file": "./partial/cHJ0cmVpdG9yaWE.json",
+            "path": "reitoria"
         },
         "cHJ0ZmFjdWxkYWRlZGVkaXJlaXRv": {
             "name": "Faculdade de Direito",
-            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVkaXJlaXRv.json"
+            "file": "./partial/cHJ0ZmFjdWxkYWRlZGVkaXJlaXRv.json",
+            "path": "faculdade-de-direito"
         },
         "cHJ0aW5zdGl0dXRvYmlvbWVkaWNv": {
             "name": "Instituto Biomédico",
-            "path": "./partial/cHJ0aW5zdGl0dXRvYmlvbWVkaWNv.json"
+            "file": "./partial/cHJ0aW5zdGl0dXRvYmlvbWVkaWNv.json",
+            "path": "instituto-biomedico"
         },
         "cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ": {
             "name": "Faculdade de Farmácia",
-            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ.json"
+            "file": "./partial/cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ.json",
+            "path": "faculdade-de-farmacia"
         },
         "cHJ0ZmFybWFjaWF1bml2ZXJzaXRhcmlh": {
             "name": "Farmácia Universitária",
-            "path": "./partial/cHJ0ZmFybWFjaWF1bml2ZXJzaXRhcmlh.json"
+            "file": "./partial/cHJ0ZmFybWFjaWF1bml2ZXJzaXRhcmlh.json",
+            "path": "farmacia-universitaria"
         },
         "cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ": {
             "name": "Faculdade de Veterinária",
-            "path": "./partial/cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ.json"
+            "file": "./partial/cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ.json",
+            "path": "faculdade-de-veterinaria"
         },
         "cHJ0aHV2ZXQ": {
             "name": "HUVET",
-            "path": "./partial/cHJ0aHV2ZXQ.json"
+            "file": "./partial/cHJ0aHV2ZXQ.json",
+            "path": "huvet"
         },
         "cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt": {
             "name": "Escola de Enfermagem",
-            "path": "./partial/cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt.json"
+            "file": "./partial/cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt.json",
+            "path": "escola-de-enfermagem"
         },
         "cHJ0ZmFjdWxkYWRlZGVtZWRpY2luYQ": {
             "name": "Faculdade de Medicina",
-            "path": "./partial/cHJ0ZmFjdWxkYWRlZGVtZWRpY2luYQ.json"
+            "file": "./partial/cHJ0ZmFjdWxkYWRlZGVtZWRpY2luYQ.json",
+            "path": "faculdade-de-medicina"
         }
-        
     }
 }
