@@ -76,8 +76,8 @@ function b64urlDecode(str) {
 
 const basename = (p) => String(p ?? "").split("/").pop().replace(/\.json$/i, "");
 
-// remove prefixo semântico (cmp, inst, blcexc, blc) do texto decodificado
-const stripPrefix = (s) => s.replace(/^(blcexc|blc|cmp|inst)/, "");
+// remove prefixo semântico (cmp, inst, prt, blcexc, blc) do texto decodificado
+const stripPrefix = (s) => s.replace(/^(blcexc|blc|cmp|inst|prt)/, "");
 
 async function fetchOrigin(path) {
   const res = await fetch(`${ORIGIN}/${DATA_PATH}/${path}`, {
@@ -157,6 +157,30 @@ async function handleItem(param, folder) {
   return json(await res.json());
 }
 
+// Normaliza o mapa/lista de partials do índice de Niterói em entradas comparáveis.
+function partialEntries(raw) {
+  const list = Array.isArray(raw)
+    ? raw.map((item) => [item?.id || basename(item?.file), item])
+    : Object.entries(raw);
+  return list
+    .filter(([id]) => id)
+    .map(([id, item]) => {
+      // "file" aponta para o JSON (ex.: ./partial/<id>.json); "path" é só o slug público.
+      const file = basename(item?.file || id);
+      const decoded = stripPrefix(b64urlDecode(file));
+      return {
+        id,
+        file,
+        keys: new Set(
+          [norm(id), norm(file), norm(item?.path), norm(item?.name), norm(decoded)].filter(Boolean)
+        ),
+      };
+    });
+}
+
+// /campus/niteroi/<partial> -> cada partial se comporta como um mini campus.
+// O arquivo do partial é servido como está; o "location" fica na raiz do próprio
+// partial (partials são blocos únicos), sem nenhum tratamento por bloco.
 async function handlePartial(campusParam, partialParam, folder) {
   if (folder !== "campus") return notFound();
 
@@ -172,15 +196,12 @@ async function handlePartial(campusParam, partialParam, folder) {
 
   const raw = decodeURIComponent(partialParam).replace(/\.json$/i, "");
   const n = norm(raw);
-  const partial = Object.entries(partials).find(([id, item]) =>
-    id === raw || norm(id) === n || norm(item?.name) === n
-  );
-  if (!partial) return notFound(`Unidade "${partialParam}" não encontrada.`);
+  const entries = partialEntries(partials);
+  const entry = entries.find((e) => e.id === raw || e.file === raw) || entries.find((e) => e.keys.has(n));
+  if (!entry) return notFound(`Unidade "${partialParam}" não encontrada.`);
 
   // O caminho vem do índice, mas só aceitamos arquivos dentro de partial/.
-  const [id, item] = partial;
-  const file = basename(item.path || id);
-  const res = await fetchOrigin(`${folder}/partial/${file}.json`);
+  const res = await fetchOrigin(`${folder}/partial/${entry.file}.json`);
   if (!res.ok) return notFound(`Arquivo da unidade "${partialParam}" não encontrado.`);
   return json(await res.json());
 }
