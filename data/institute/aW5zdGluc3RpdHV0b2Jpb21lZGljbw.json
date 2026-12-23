@@ -1,0 +1,10 @@
+{
+  "name": "Instituto Biomédico",
+  "campus": "cHJ0aW5zdGl0dXRvYmlvbWVkaWNv",
+  "occupancy": [
+    "unico"
+  ],
+  "acronym": "CMB",
+  "courses": ["Biomedicina"],
+  "email": "cmb@id.uff.br"
+}
