@@ -1,0 +1,13 @@
+{
+  "name": "Instituto de Ciências Exatas",
+  "campus": ["Y21wdm9sdGFyZWRvbmRh"],
+  "occupancy": ["YmxjZXhjYg"],
+  "acronym": "VCX",
+  "courses":[
+  "Física Computacional",
+  "Matemática Computacional",
+  "Química Tecnológica"
+]
+ ,
+  "email": "sa.vcx@id.uff.br"
+}

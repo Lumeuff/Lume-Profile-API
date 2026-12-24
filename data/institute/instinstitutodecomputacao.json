@@ -1,0 +1,14 @@
+{
+  "name": "Instituto de Computação",
+  "campus": ["Y21wcHJhaWF2ZXJtZWxoYQ"],
+  "occupancy": ["YmxjZQ"],
+  "acronym": "TIC",
+  "courses": [
+  "Ciência da Computação",
+  "Inteligência Artificial e Ciência de Dados",
+  "Sistemas de Informação",
+  "Tecnologia de Sistemas de Computação"
+]
+,
+  "email": "secretaria@ic.uff.br"
+}

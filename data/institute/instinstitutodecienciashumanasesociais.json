@@ -1,0 +1,15 @@
+{
+  "name": "Instituto de Ciências Humanas e Sociais",
+  "campus": ["Y21wdm9sdGFyZWRvbmRh"],
+  "occupancy": ["YmxjYQ","YmxjYg","YmxjYw"],
+  "acronym": "VCH",
+  "courses": [
+  "Administração",
+  "Administração Pública",
+  "Ciências Contábeis",
+  "Direito",
+  "Psicologia"
+]
+,
+  "email": "vch.ret@id.uff.br"
+}
