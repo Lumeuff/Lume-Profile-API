@@ -1,3 +1,6 @@
 name = "lume-api"
 main = "worker.js"
 compatibility_date = "2026-12-01"
+
+# Exigido pelo "wrangler preview" (deploy de branches que não são a de produção)
+[previews]
