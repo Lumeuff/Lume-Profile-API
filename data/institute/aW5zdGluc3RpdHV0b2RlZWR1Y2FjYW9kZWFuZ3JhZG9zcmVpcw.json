@@ -1,0 +1,14 @@
+{
+  "name": "Instituto de Educação de Angra dos Reis",
+  "campus": ["Y21wYW5ncmFkb3NyZWlz"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "IEAR",
+  "undergraduate": true,
+  "courses": [
+  "Geografia",
+  "Pedagogia",
+  "Políticas Públicas"
+]
+,
+  "email": "iear@id.uff.br"
+}

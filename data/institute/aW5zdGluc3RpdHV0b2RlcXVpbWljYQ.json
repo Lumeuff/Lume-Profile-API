@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Química",
+  "campus": ["Y21wdmFsb25ndWluaG8"],
+  "occupancy": ["YmxjZXhjYw"],
+  "acronym": "EGQ",
+  "undergraduate": true,
+  "courses": ["Química", "Química Industrial"],
+  "email": "egq.ret@id.uff.br"
+}

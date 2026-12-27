@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Psicologia",
+  "campus": ["Y21wZ3JhZ29hdGE"],
+  "occupancy": ["Ymxjbg"],
+  "acronym": "IPSi",
+  "undergraduate": true,
+  "courses": ["Psicologia"],
+  "email": "secretaria.ips@id.uff.br"
+}

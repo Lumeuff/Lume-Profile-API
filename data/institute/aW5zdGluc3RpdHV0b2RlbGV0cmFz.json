@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Letras",
+  "campus": ["Y21wZ3JhZ29hdGE"],
+  "occupancy": ["YmxjYg","YmxjYw"],
+  "acronym": "EGL",
+  "undergraduate": true,
+  "courses": ["Letras"],
+  "email": "direcaoletras.egl.ret@id.uff.br"
+}

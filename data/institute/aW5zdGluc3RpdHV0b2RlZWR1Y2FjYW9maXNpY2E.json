@@ -1,0 +1,12 @@
+{
+  "name": "Instituto de Educação Física",
+  "campus": ["Y21wZ3JhZ29hdGE"],
+  "occupancy": ["YmxjZXhjYw"],
+  "acronym": "IEF",
+  "undergraduate": true,
+  "courses": [
+  "Educação Física"
+]
+,
+  "email": "secretariaief.gef@gmail.com"
+}

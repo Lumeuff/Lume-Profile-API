@@ -1,0 +1,9 @@
+{
+  "name": "Faculdade de Veterinária",
+  "campus": ["cHJ0ZmFjdWxkYWRlZGV2ZXRlcmluYXJpYQ"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "CMV",
+  "undergraduate": true,
+  "courses": ["Medicina Veterinária"],
+  "email": "secretaria.cmv@id.uff.br"
+}

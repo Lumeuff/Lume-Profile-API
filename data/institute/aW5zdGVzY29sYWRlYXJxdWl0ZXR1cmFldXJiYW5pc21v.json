@@ -1,0 +1,13 @@
+{
+  "name": "Escola de Arquitetura e Urbanismo",
+  "campus": [
+    "Y21wcHJhaWF2ZXJtZWxoYQ"
+  ],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "TCA",
+  "undergraduate": true,
+  "courses": [
+    "Arquitetura e Urbanismo"
+  ],
+  "email": "sa.tca@id.uff.br"
+}

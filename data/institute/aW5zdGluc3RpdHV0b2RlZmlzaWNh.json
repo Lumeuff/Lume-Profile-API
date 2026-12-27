@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Física",
+  "campus": ["Y21wcHJhaWF2ZXJtZWxoYQ"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "EGF",
+  "undergraduate": true,
+  "courses": ["Física"],
+  "email": "egf.ret@id.uff.br"
+}

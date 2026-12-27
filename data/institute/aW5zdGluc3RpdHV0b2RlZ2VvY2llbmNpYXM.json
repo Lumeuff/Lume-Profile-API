@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Geociências",
+  "campus": ["Y21wcHJhaWF2ZXJtZWxoYQ"],
+  "occupancy": ["Ymxjbw","YmxjcA"],
+  "acronym": "EGG",
+  "undergraduate": true,
+  "courses": ["Ciência Ambiental", "Geofísica", "Geografia"],
+  "email": "egg.ret@id.uff.br"
+}

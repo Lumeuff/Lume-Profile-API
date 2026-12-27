@@ -1,0 +1,9 @@
+{
+  "name": "Faculdade de Odontologia",
+  "campus": ["Y21wdmFsb25ndWluaG8"],
+  "occupancy": ["YmxjZXhjYw"],
+  "acronym": "CMO",
+  "undergraduate": true,
+  "courses": ["Odontologia"],
+  "email": "sa.cmo@id.uff.br"
+}

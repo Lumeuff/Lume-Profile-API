@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Saúde de Nova Friburgo",
+  "campus": ["Y21wbm92YWZyaWJ1cmdv"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "ISNF",
+  "undergraduate": true,
+  "courses": ["Biomedicina", "Fonoaudiologia", "Odontologia"],
+  "email": "secretaria.isnf@id.uff.br"
+}
