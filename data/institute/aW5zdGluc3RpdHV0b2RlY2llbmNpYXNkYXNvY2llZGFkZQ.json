@@ -1,0 +1,14 @@
+{
+  "name": "Instituto de Ciências da Sociedade",
+  "campus": ["Y21wbWFjYWU"],
+  "occupancy": ["YmxjZA"],
+  "acronym": "ICM",
+  "undergraduate": true,
+  "courses": [
+  "Administração",
+  "Ciências Contábeis",
+  "Direito"
+]
+,
+  "email": "icm@id.uff.br"
+}

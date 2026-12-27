@@ -1,0 +1,9 @@
+{
+  "name": "Instituto do Noroeste Fluminense de Educação Superior",
+  "campus": ["Y21wc2FudG9hbnRvbmlvZGVwYWR1YQ"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "INF",
+  "undergraduate": true,
+  "courses": ["Ciências Naturais", "Computação", "Educação no Campo", "Física", "Matemática", "Pedagogia"],
+  "email": "inf.ret@id.uff.br"
+}

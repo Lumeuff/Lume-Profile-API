@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Matemática e Estatística",
+  "campus": ["Y21wZ3JhZ29hdGE"],
+  "occupancy": ["YmxjZw","YmxjaA"],
+  "acronym": "IME",
+  "undergraduate": true,
+  "courses": ["Estatística", "Matemática"],
+  "email": "secretaria.ime@id.uff.br"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Instituto de Humanidades e Saúde",
+  "campus": ["Y21wcmlvZGFzb3N0cmFz"],
+  "occupancy": ["YmxjZXhjYg"],
+  "acronym": "IHS",
+  "undergraduate": true,
+  "courses": ["Enfermagem", "Produção Cultural", "Psicologia", "Serviço Social"],
+  "email": "rhs.ret@id.uff.br"
+}

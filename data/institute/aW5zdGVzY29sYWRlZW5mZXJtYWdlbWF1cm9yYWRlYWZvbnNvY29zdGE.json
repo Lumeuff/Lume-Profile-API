@@ -1,0 +1,9 @@
+{
+  "name": "Escola de Enfermagem Aurora de Afonso Costa",
+  "campus": ["cHJ0ZXNjb2xhZGVlbmZlcm1hZ2Vt"],
+  "occupancy": ["YmxjZXhjYQ"],
+  "acronym": "CME",
+  "undergraduate": true,
+  "courses": ["Enfermagem"],
+  "email": "sa.cme@id.uff.br"
+}

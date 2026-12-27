@@ -1,0 +1,15 @@
+{
+  "name": "Faculdade de Farmácia",
+  "campus": [
+    "cHJ0ZmFjdWxkYWRlZGVmYXJtYWNpYQ"
+  ],
+  "occupancy": [
+    "YmxjZXhjYQ"
+  ],
+  "acronym": "CMF",
+  "undergraduate": true,
+  "courses": [
+    "Farmácia"
+  ],
+  "email": "cmf@id.uff.br"
+}

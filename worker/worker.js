@@ -142,6 +142,33 @@ async function handleList(url, route, folder) {
   });
 }
 
+// Carrega o campus apontado por um instituto. Ids "prt..." são unidades isoladas
+// de Niterói e ficam em campus/partial/; os demais ficam em campus/.
+async function loadCampus(id) {
+  if (!/^[\w-]+$/.test(id)) return null;
+  const dir = b64urlDecode(id).startsWith("prt") ? "campus/partial" : "campus";
+  const res = await fetchOrigin(`${dir}/${id}.json`);
+  if (res.status === 404) return null;
+  // Falha temporária vira 502 (sem cache), em vez de uma resposta incompleta cacheada.
+  if (!res.ok) throw new Error(`campus ${id} indisponível (${res.status})`);
+  return res.json();
+}
+
+// Troca os ponteiros do instituto pelo conteúdo: campus -> "name" do campus e
+// occupancy -> "value" do bloco. Os blocos são procurados somente nos campi
+// referenciados pelo próprio instituto; ponteiros inexistentes são omitidos.
+async function resolveInstitute(data) {
+  const campuses = (await Promise.all((data.campus || []).map(loadCampus))).filter(Boolean);
+  const values = (data.occupancy || []).flatMap((id) =>
+    campuses.map((c) => c.blocks?.[id]?.value).filter(Boolean)
+  );
+  return {
+    ...data,
+    campus: campuses.map((c) => c.name),
+    occupancy: [...new Set(values)],
+  };
+}
+
 async function handleItem(param, folder) {
   const entries = await loadIndex(folder);
   const entry = findEntry(entries, param);
@@ -154,7 +181,8 @@ async function handleItem(param, folder) {
 
   const res = await fetchOrigin(`${folder}/${entry.file}`);
   if (!res.ok) return notFound(`Arquivo de dados de "${param}" não encontrado.`);
-  return json(await res.json());
+  const data = await res.json();
+  return json(folder === "institute" ? await resolveInstitute(data) : data);
 }
 
 // Normaliza o mapa/lista de partials do índice de Niterói em entradas comparáveis.
